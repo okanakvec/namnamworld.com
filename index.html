@@ -16,9 +16,19 @@
 <meta property="og:url" content="https://namnamworld.com/">
 <meta property="og:image" content="https://namnamworld.com/resimler/paylasim.jpg">
 <meta name="theme-color" content="#a9daf4">
+<script>
+// Dışarıdan gelen ve cihazında Türkçe olmayan ziyaretçiye İngilizce sayfa açılır.
+// Site içinden gelen (dil düğmesine basan) olduğu yerde kalır; hiçbir şey saklanmaz.
+(function(){
+var diller=navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language||'tr'];
+var turkce=diller.some(function(d){return /^tr\b/i.test(d)});
+var icerden=document.referrer.indexOf(location.origin+'/')===0;
+if(!turkce&&!icerden&&!/bot|crawl|spider/i.test(navigator.userAgent))location.replace('en/');
+})();
+</script>
 <link rel="icon" href="resimler/simge.png">
 <link rel="apple-touch-icon" href="resimler/simge.png">
-<link rel="stylesheet" href="stil.css">
+<link rel="stylesheet" href="stil.css?v=dfa97b2c">
 </head>
 <body>
 <header class="kapak">

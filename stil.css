@@ -61,6 +61,7 @@ a:focus-visible{outline:4px solid var(--mor);outline-offset:4px;border-radius:8p
 .dil a,.dil span{display:block;font-size:1rem;padding:.75em 1em .65em;border-radius:99px;color:var(--murekkep);text-decoration:none;font-weight:700}
 .dil span{background:var(--murekkep);color:#fff}
 .dil a:hover{background:#fff}
-.kapak .dil{position:absolute;top:16px;right:16px}
+.kapak{padding-top:16px}
+.kapak .dil{position:relative;z-index:2;display:flex;width:fit-content;margin:0 0 clamp(8px,2vh,20px) auto}
 .ust .ic{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
-@media (max-width:760px){.kapak{padding-top:84px}.ust .ic{gap:8px}.ust .ic>a{font-size:1.05rem;gap:.45em}.ust img{width:38px}.ust .dil a,.ust .dil span{font-size:.9rem;padding:.75em .75em .65em}}
+@media (max-width:760px){.ust .ic{gap:8px}.ust .ic>a{font-size:1.05rem;gap:.45em}.ust img{width:38px}.ust .dil a,.ust .dil span{font-size:.9rem;padding:.75em .75em .65em}}
