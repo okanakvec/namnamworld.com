@@ -36,6 +36,8 @@ a:focus-visible{outline:4px solid var(--mor);outline-offset:4px;border-radius:8p
 .oyunlar img{width:100%;border-radius:24px}
 .oyunlar h3{font-size:clamp(1.5rem,2.6vw,1.9rem);margin:.8em 18px 0}
 .oyunlar p{margin:.4em 18px 0}
+/* Tek kalan son kart ortada durur. */
+.oyunlar article:last-child:nth-child(odd){grid-column:1/-1;justify-self:center;width:calc(50% - clamp(10px,1.5vw,18px))}
 
 .aile{--zemin:var(--murekkep);color:#f3ecff;padding-bottom:clamp(56px,9vw,100px)}
 .aile h2{font-size:clamp(1.9rem,4vw,2.9rem);color:#fff}
@@ -61,6 +63,7 @@ a:focus-visible{outline:4px solid var(--mor);outline-offset:4px;border-radius:8p
 
 @media (max-width:760px){
 .sahne,.deniz .sahne,.oyunlar{grid-template-columns:1fr}
+.oyunlar article:last-child:nth-child(odd){width:auto}
 .deniz .sahne img{order:0}
 .sahne img{border-width:7px;border-radius:26px}
 .oyunlar article{border-radius:26px;padding:7px 7px 22px}
